@@ -1,6 +1,6 @@
 cask "brew-helper" do
-  version "0.1.0"
-  sha256 "e22167dd9457c96d7481de6d7f49887463896cec25be3c5da16ce7647d5f5cf8"
+  version "0.3.0"
+  sha256 "3144f3832a2d454bff553bb5751af4e0edfdb147afab0f685fd46422cd3abf32"
 
   url "https://github.com/pauloricardo-ggs/brew-helper/releases/download/v#{version}/brew-helper.zip"
   name "Brew Helper"
